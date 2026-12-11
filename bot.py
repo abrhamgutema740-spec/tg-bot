@@ -6,14 +6,14 @@ import urllib.request
 from datetime import date, timedelta
 
 # ============ SETTINGS: change these ============
-BOT_TOKEN = "PUT_BOT_TOKEN_HERE"      # from @BotFather
-ADMIN_ID = 0                          # your numeric ID (send /id to the bot)
+BOT_TOKEN = "PUT_BOT_TOKEN_HERE"      
+ADMIN_ID = 0                          
 MY_USERNAME = "@your_username"
-MY_PHONE = "09XXXXXXXX"
+MY_PHONE = "0969170039"
 BANK_ACCOUNT = "CBE: 1000XXXXXXXXX (Account holder name)"
-PACK_PRICE = "XXX ብር"
-VIDEO_PRICE = "XXX ብር"
-WAIT_MINUTES = 30                     # send your phone if not verified in this time
+PACK_PRICE = "1500 ብር"
+VIDEO_PRICE = "1500 ብር"
+WAIT_MINUTES = 30           
 DAYS_TO_SHOW = 14
 # ================================================
 
