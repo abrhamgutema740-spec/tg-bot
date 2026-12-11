@@ -16,8 +16,8 @@ PACK_IDS = [int(x) for x in (os.environ.get("PACK_IDS") or os.environ.get("PACK_
 MY_USERNAME = "@Ab2169"
 MY_PHONE = "0969170039"
 BANK_ACCOUNT = "1000455354394 (Abrham Gutema)"
-PACK_PRICE = "XXX ብር"
-VIDEO_PRICE = "XXX ብር"
+PACK_PRICE = "500 ብር"
+VIDEO_PRICE = "1500 ብር"
 WAIT_MINUTES = 30                     # send your phone if not verified in this time
 DAYS_TO_SHOW = 14
 # ================================================
