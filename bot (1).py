@@ -89,7 +89,7 @@ def setup_look():
 
 def menu(chat):
     send(chat, f"✨ <b>እንኳን ደህና መጡ!</b> ✨\n{LINE}\n\n"
-               "የማስታወቂያ ፍላጎትዎ ምንድን ነው?\nከታች አንዱን ይምረጡ 👇", [
+               "ፍላጎትዎ ምንድን ነው?\nከታች አንዱን ይምረጡ 👇", [
         [btn("🟢 📦 PACK መግዛት", "pack", "success")],
         [btn("🔵 🎬 ቪዲዮ ማሰራት", "video", "primary")],
         [btn("💬 ሌላ ፍላጎት", "other")],
